@@ -43,7 +43,7 @@ include '../includes/header.php';
     <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="dashboard.php">
             <img src="../assets/img/logo.png" alt="Agoncillo Logo" class="me-2" style="height: 40px;">
-            <span>Agoncillo Alert</span>
+            <span>MERS</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>
